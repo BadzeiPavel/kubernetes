@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: order-config
+data:
+  SPRING_PROFILES_ACTIVE: docker
+  ORDER_SERVICE_PORT: "8083"
+  DATABASE_HOST: postgres
+  DATABASE_PORT: "5432"
+  DATABASE_NAME: store
+  DATABASE_SCHEMA: order_schema
+  USER_SERVICE_URL: http://user-service:8081
+  KAFKA_BOOTSTRAP_SERVERS: kafka:9092
