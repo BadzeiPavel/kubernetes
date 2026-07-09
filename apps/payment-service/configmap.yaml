@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: payment-config
+data:
+  MONGODB_URI: mongodb://mongo:27017/payment_db
+  KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+  RANDOM_API_URL: https://www.random.org/integers/?num=1&min=1&max=10&col=1&base=10&format=plain
