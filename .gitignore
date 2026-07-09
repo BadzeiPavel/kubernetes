@@ -1,4 +1,4 @@
-**/secret.yaml
+**/secrets.yaml
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar

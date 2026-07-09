@@ -5,7 +5,7 @@ metadata:
 data:
   SPRING_PROFILES_ACTIVE: docker
   USER_SERVICE_PORT: "8081"
-  DATABASE_HOST: postgres
+  DATABASE_HOST: postgres-user
   DATABASE_PORT: "5432"
   DATABASE_NAME: store
   DATABASE_SCHEMA: user_schema
